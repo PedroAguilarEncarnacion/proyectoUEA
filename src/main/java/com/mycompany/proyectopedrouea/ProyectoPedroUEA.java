@@ -11,6 +11,6 @@ package com.mycompany.proyectopedrouea;
 public class ProyectoPedroUEA {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        System.out.println("Hola Pedro");
     }
 }
